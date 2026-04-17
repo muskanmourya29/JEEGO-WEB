@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEEGO - Conquer JEE Smartly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> <!-- LOGIN POPUP -->
+    <div class="popup" id="popup">
+        <div class="popup-content"> <span class="close-btn" onclick="closePopup()">×</span>
+            <h2>Welcome to JEEGO</h2>
+            <p>Login to start your JEE preparation journey</p> <input type="text" id="email" placeholder="Enter Email">
+            <input type="password" id="password" placeholder="Enter Password"> <button class="login"
+                onclick="loginUser()">Login</button>
+            
+        </div>
+    </div>
+    <header>
+        <div class="logo"> <img src="jeego_logo.png" alt="JEEGO"></div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <nav id="navbar">
+             <a href="#About">About</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Premium</a>
+            <a href="login.html"
+            class="login-btn">Login</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        
+    </section>
+    <div class="section">
+        <h2>About Us(The Vision)</h2>
+        <div class="about-card">
+        <p>JEEGO is not just an app — it’s a trusted companion for every JEE aspirant. Whether you're studying
+            in a
+            coaching institute in Lucknow or preparing from home, JEEGO gives you a real Computer-Based Test
+            (CBT)
+            experience just like the actual exam. Our mission is simple: To make JEE preparation smart,
+            affordable, and
+            result-driven, especially for students who are serious about achieving their dream college —
+            including
+            droppers who are ready to give their best shot.</p>
+            </div>
+    </div>
+    <section id="features" class="section">
+        <h2>Powerful Features</h2>
+        <div class="features">
+            <div class="card">
+                <h3>Real Test Engine</h3>
+                <p>Exam interface inspired by official NTA format with timer & question palette.</p>
+            </div>
+            <div class="card">
+                <h3>Performance Analytics</h3>
+                <p>Track accuracy, speed, and weak topics with smart reports.</p>
+            </div>
+            <div class="card">
+                <h3>Digital Notebook</h3>
+                <p>Physics formulas, Maths theorems & Chemistry reactions at one place.</p>
+            </div>
+            <div class="card">
+                <h3>Previous Year Papers</h3>
+                <p>Practice 2020–2025 real papers and boost exam confidence.</p>
+            </div>
+        </div>
+    </section>
+    <section id="pricing" class="section">
+        <h2>JEEGO Premium Plans</h2>
+        <div class="pricing">
+            <div class="price-card">
+                <h3>Basic</h3>
+                <p class="price">₹199 / Month</p>
+                <p>Access to mock tests<br>Limited analytics</p> <button>Choose Plan</button>
+            </div>
+            <div class="price-card">
+                <h3>Pro</h3>
+                <p class="price">₹499 / Month</p>
+                <p>Full mock tests<br>Advanced analytics<br>Exclusive PDFs</p> <button>Go Premium</button>
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="section showcase">
+
+        <h2>See JEEGO in Action</h2>
+
+        <div class="image-container">
+
+            <div class="img-card">
+                <img src="test.png" alt="Mock Test UI">
+                <p>Real Exam Interface</p>
+            </div>
+
+            <div class="img-card">
+                <img src="analytics.png" alt="Analytics">
+                <p>Performance Analytics</p>
+            </div>
+
+            <div class="img-card">
+                <img src="papers.png" alt="Dashboard">
+                <p>Smart Dashboard</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="section contact">
+        <h2>Contact Us</h2>
+
+           
+
+        <section class="support-section">
+            <div class="support-container">
+                <p>Have questions or need guidance? We're here to help you succeed in your JEE journey.</p>
+        
+                <h2>Need Help?</h2>
+                <p class="subtitle">We're here to support your JEE journey 🚀</p>
+        
+                <div class="support-box">
+        
+                   
+                    <!-- ASK FORM -->
+                    <div class="ask-box">
+                        <h3>Ask Anything</h3>
+                        <form>
+                            <textarea placeholder="Type your question..." required></textarea>
+                            <button type="submit">Ask Now 🚀</button>
+                        </form>
+                    </div>
+        
+                </div>
+        
+            </div>
+        </section>
+    </section>
+    <footer>
+        <p>© 2026 JEEGO | All Rights Reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
